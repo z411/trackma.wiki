@@ -7,6 +7,7 @@ Another objective is to make it easy to code a new interface (even for another p
 Current features:
 * Fetch information from websites
 * Keep and update information locally, this is useful when you're offline and still want to check and update your list
+* Upload any changes made in the local list to the remote website
 * Play episodes automatically, and update the list when you finish watching it
 * Update information like episodes, score and status
 
