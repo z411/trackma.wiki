@@ -1,6 +1,8 @@
-wMAL (temporary) is a show updater script designed for GNU/Linux to sync information in websites like MyAnimeList, Melative, AniDB and VNDB. It's designed to give the user freedom to choose his favorite graphical interface and website to keep his list. Another objective is to make it easy to code a new interface or API implementation since they almost work like plug-ins.
+wMAL (temporary) is a show updater script designed for GNU/Linux to sync information in websites like MyAnimeList, Melative, AniDB and VNDB. It's designed to give the user freedom to choose his favorite graphical interface and website to keep his list.
 
-**The development has just started and the application is very experimental, so please don't hesitate to report the bugs or suggest features.**
+Another objective is to make it easy to code a new interface (even for another platform) or API implementation for other websites as they almost work like plug-ins.
+
+**Note: The development has just started and the application is very experimental, so please don't hesitate to report the bugs or suggest features.**
 
 Current features:
 * Fetch information from websites
