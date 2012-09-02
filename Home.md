@@ -20,7 +20,7 @@ Currently it can update information only with MyAnimeList, but it can still fetc
 ### Curses/Urwid interface
 ![Curses/Urwid](http://i1167.photobucket.com/albums/q621/z411/wmal-curses.jpg)
 
-### CLI interface
+### CLI
 ![CLI](http://i1167.photobucket.com/albums/q621/z411/wmal.jpg)
 
 # Progress
