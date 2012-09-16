@@ -33,8 +33,8 @@ The objective is to support all the features in every site, but development is s
     | Fetch list | Yes | No    | Yes      | Yes  |
     | Update     | Yes | No    | No       | No   |
     | Status     | Yes | No    | No       | No   |
-    | Search/Add | No  | No    | No       | No   |
-    | Delete     | No  | No    | No       | No   |
+    | Search/Add | Yes | No    | No       | No   |
+    | Delete     | Yes | No    | No       | No   |
     ----------------------------------------------
 
 The engine currently supports launching a media player, and I'll implement an automatic tracker eventually.
