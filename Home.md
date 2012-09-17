@@ -26,16 +26,17 @@ Currently it can update information only with MyAnimeList, but it can still fetc
 # Progress
 The objective is to support all the features in every site, but development is still experimental so it's currently like this:
 
-    ----------------------------------------------
-    |            | MAL | AniDB | Melative | VNDB |
-    ----------------------------------------------
-    | Log-in     | Yes | Yes   | Yes      | No   |
-    | Fetch list | Yes | No    | Yes      | Yes  |
-    | Update     | Yes | No    | No       | No   |
-    | Status     | Yes | No    | No       | No   |
-    | Search/Add | Yes | No    | No       | No   |
-    | Delete     | Yes | No    | No       | No   |
-    ----------------------------------------------
+                           API support                Interface Support
+    ----------------------------------------------  ----------------------
+    |            | MAL | AniDB | Melative | VNDB |  | CLI | curses | GTK |
+    ----------------------------------------------  ----------------------
+    | Log-in     | Yes | Yes   | Yes      | No   |  | Yes | Yes    | Yes |
+    | Fetch list | Yes | No    | Yes      | Yes  |  | Yes | Yes    | Yes |
+    | Update     | Yes | No    | No       | No   |  | Yes | Yes    | Yes |
+    | Status     | Yes | No    | No       | No   |  | Yes | Yes    | Yes |
+    | Search/Add | Yes | No    | No       | No   |  | Yes | No     | Yes |
+    | Delete     | Yes | No    | No       | No   |  | Yes | Yes    | Yes |
+    ----------------------------------------------  ----------------------
 
 The engine currently supports launching a media player, and I'll implement an automatic tracker eventually.
 
