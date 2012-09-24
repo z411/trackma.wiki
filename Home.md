@@ -23,6 +23,11 @@ Currently it can update information only with MyAnimeList, but it can still fetc
 ### CLI
 ![CLI](http://i1167.photobucket.com/albums/q621/z411/wmal.jpg)
 
+# How to help
+All help and feedback is appreciated, if you find any problems, please don't hesitate to open a new issue in the issue tracker.
+
+If you have suggestions, ideas, want to help in any way, or just want to tell me how well/badly it worked for you, please send me a message through Git or to electrik.persona@gmail.com
+
 # Progress
 The objective is to support all the features in every site, but development is still experimental so it's currently like this:
 
