@@ -10,6 +10,7 @@ Current features:
 * Upload any changes made in the local list to the remote website
 * Play episodes automatically, and update the list when you finish watching it
 * Update information like episodes, score and status
+* Detects if there's a media player running and updates the show (experimental)
 
 Currently it can update information only with MyAnimeList, but it can still fetch information from Melative, AniDB and VNDB. Eventually it should be able to update too.
 
