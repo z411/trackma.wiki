@@ -50,7 +50,7 @@ The objective is to support every mediatype in each site, but for now this is wh
 
 * MAL: Anime, Manga
 * AniDB: N/A
-* Melative: Anime...
+* Melative: Anime, Manga, VNs, LNs
 * VNDB: VNs
 
 # Why text interfaces?
