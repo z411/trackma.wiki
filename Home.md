@@ -40,7 +40,7 @@ The objective is to support all the features in every site, but development is s
     | Fetch list | Yes | No    | Yes      | Yes  |  | Yes | Yes    | Yes |
     | Update     | Yes | No    | No       | No   |  | Yes | Yes    | Yes |
     | Status     | Yes | No    | No       | No   |  | Yes | Yes    | Yes |
-    | Search/Add | Yes | No    | No       | No   |  | Yes | No     | Yes |
+    | Search/Add | Yes | No    | No       | No   |  | Yes | Yes    | Yes |
     | Delete     | Yes | No    | No       | No   |  | Yes | Yes    | Yes |
     ----------------------------------------------  ----------------------
 
