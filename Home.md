@@ -10,7 +10,7 @@ Current features:
 * Upload any changes made in the local list to the remote website
 * Play episodes automatically, and update the list when you finish watching it
 * Update information like episodes, score and status
-* Detects if there's a media player running and updates the show (experimental)
+* Detects if there's a media player running and updates the show
 
 Currently it can update information only with MyAnimeList, but it can still fetch information from Melative, AniDB and VNDB. Eventually it should be able to update too.
 
@@ -44,7 +44,7 @@ The objective is to support all the features in every site, but development is s
     | Delete     | Yes | No    | No       | No   |  | Yes | Yes    | Yes |
     ----------------------------------------------  ----------------------
 
-The engine currently supports launching a media player, and I'll implement an automatic tracker eventually.
+The engine currently supports launching a media player and checking for already running players.
 
 # Supported mediatypes
 The objective is to support every mediatype in each site, but for now this is what we have:
