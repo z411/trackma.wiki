@@ -36,12 +36,13 @@ The objective is to support all the features in every site, but development is s
     ----------------------------------------------  ----------------------
     |            | MAL | AniDB | Melative | VNDB |  | CLI | curses | GTK |
     ----------------------------------------------  ----------------------
-    | Log-in     | Yes | Yes   | Yes      | No   |  | Yes | Yes    | Yes |
+    | Log-in     | Yes | Yes   | Yes      | Yes  |  | Yes | Yes    | Yes |
     | Fetch list | Yes | No    | Yes      | Yes  |  | Yes | Yes    | Yes |
-    | Update     | Yes | No    | No       | No   |  | Yes | Yes    | Yes |
-    | Status     | Yes | No    | No       | No   |  | Yes | Yes    | Yes |
-    | Search/Add | Yes | No    | No       | No   |  | Yes | Yes    | Yes |
-    | Delete     | Yes | No    | No       | No   |  | Yes | Yes    | Yes |
+    | Update     | Yes | No    | No       | Yes  |  | Yes | Yes    | Yes |
+    | Status     | Yes | No    | No       | Yes  |  | Yes | Yes    | Yes |
+    | Search/Add | Yes | No    | No       | Yes  |  | Yes | Yes    | Yes |
+    | Delete     | Yes | No    | No       | Yes  |  | Yes | Yes    | Yes |
+    | View info  | No  | No    | No       | No   |  | No  | No     | No  |
     ----------------------------------------------  ----------------------
 
 The engine currently supports launching a media player and checking for already running players.
