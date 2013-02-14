@@ -1,33 +1,33 @@
-wMAL (temporary) is a show updater script designed for GNU/Linux to sync information in websites like MyAnimeList, Melative, AniDB and VNDB. It's designed to give the user freedom to choose his favorite graphical interface and website to keep his list.
+This is a small development guideline.
 
-Another objective is to make it easy to code a new interface (even for another platform) or API implementation for other websites as they almost work like plug-ins.
+# Design goals
+- Excel at managing local list offline and send/receive data over the network only when necessary
+- Highly configurable
+- Simple as possible; do what it's supposed to do and be good at it
+- Make it easy to implement new interfaces and new libraries to connect to different list management sites
 
-**Note: The development has just started and the application is very experimental, so please don't hesitate to report the bugs or suggest features.**
+# Design Model
+The program is designed in the following manner:
 
-Current features:
-* Fetch information from websites
-* Keep and update information locally, this is useful when you're offline and still want to check and update your list
-* Upload any changes made in the local list to the remote website
-* Play episodes automatically, and update the list when you finish watching it
-* Update information like episodes, score and status
-* Detects if there's a media player running and updates the show
+    UI (GTK)    <-->        <-->              <--> Lib (libmelative) <-->
+    UI (curses) <--> Engine <--> Data Manager <--> Lib (libmal)      <--> Internet
+    UI (CLI)    <-->        <-->      |       <--> Lib (libvndb)     <-->
+         v                            v
+    Acccount Man.                   Local DB
 
-Currently it can update information only with MyAnimeList, but it can still fetch information from Melative, AniDB and VNDB. Eventually it should be able to update too.
+1. The main binary (bin/wmal*) launches the ``UI``.
+2. The ``UI`` connects to a simple ``Account Manager`` (accountman.py) which reads and saves account information.
+3. The ``UI`` launches the ``Engine`` (engine.py) providing account information.
+4. The ``Engine`` asks the ``Data Manager`` to load the list.
+5. The ``Data Manager`` (data.py) decides if it should load a list from the ``Local DB``, or ask the ``Lib`` (lib/lib*.py) to request information from the internet.
+6. Everything is saved in the Local DB and returns an OK to the ``Engine``, which returns an OK to the ``UI``.
 
-# Screenshots
-### GTK interface
-![GTK](http://i1167.photobucket.com/albums/q621/z411/wmal-gtk.jpg)
+After this, everything else requested by the ``UI`` is handled by the ``Engine``. It will talk to the ``Data Manager`` if it needs information from it, and return the information to the ``UI``. The ``Data Manager`` will do the same.
 
-### Curses/Urwid interface
-![Curses/Urwid](http://i1167.photobucket.com/albums/q621/z411/wmal-curses.jpg)
+# Coding a new UI or Lib
+The advantage of the aforementioned design is that if you decide to code a new UI you just have to worry about talking to the Engine. At the same time, if you decide to code a new Lib, you just have to worry about replying to the Data Manager.
 
-### CLI
-![CLI](http://i1167.photobucket.com/albums/q621/z411/wmal.jpg)
-
-# How to help
-All help and feedback is appreciated, if you find any problems, please don't hesitate to open a new issue in the issue tracker.
-
-If you have suggestions, ideas, want to help in any way, or just want to tell me how well/badly it worked for you, please send me a message through Git or to electrik.persona@gmail.com
+Documentation and examples will be uploaded once it's done.
 
 # Progress
 The objective is to support all the features in every site, but development is still experimental so it's currently like this:
