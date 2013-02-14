@@ -1,3 +1,5 @@
+The configuration file is a JSON file located in ~/.wmal/config.json
+
 {|
 ! Key
 ! Description
