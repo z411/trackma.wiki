@@ -24,7 +24,8 @@ The program is designed in the following manner:
 
 After this, everything else requested by the ``UI`` is handled by the ``Engine``. It will talk to the ``Data Manager`` if it needs information from it, and return the information to the ``UI``. The ``Data Manager`` will do the same.
 
-In other words, modules only talk to the module next to it. Do its thing, request information to the right if needed, reply to the left.
+In other words, modules only talk to the module next to it.
+Do its thing, ask form information to the right if needed, reply to the left.
 
 # Coding a new UI or Lib
 The advantage of the aforementioned design is that if you decide to code a new UI you just have to worry about talking to the Engine. At the same time, if you decide to code a new Lib, you just have to worry about replying to the Data Manager.
