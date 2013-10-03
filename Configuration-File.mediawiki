@@ -29,10 +29,14 @@ The configuration file is a JSON file located in ~/.wmal/config.json
 |String
 * "off": No autosend.
 * "always": Autosend after every change.
-* "at_exit": Autosend when exiting program.
 * "hours": Autosend after specified hours.
 * "size": Autosend after queue reaches specified size.
-|"at_exit"
+|"hours"
+|-
+|autosend_at_exit
+|Specifies whether changes should be sent when exiting the program.
+|Boolean
+|true
 |-
 |autosend_hours
 |How many hours to wait before autosending. Only works if "autosend" is set to "hours"; ignored otherwise.
@@ -50,12 +54,12 @@ The configuration file is a JSON file located in ~/.wmal/config.json
 |true
 |-
 |player
-|Process name of the media player to use. Currently used both to launch it, and for the tracker to detect if an instance of it is already running in the background. This might change in the near future.
+|Process name of the media player to launch to play an episode.
 |String
 |"mpv"
 |-
 |searchdir
-|Full path of the directory to search for video files when launching a media player, or detecting a running player.
+|Full path of the directory to search for video files when launching a media player.
 |String
 |"/home/user/Videos"
 |-
@@ -68,6 +72,11 @@ The configuration file is a JSON file located in ~/.wmal/config.json
 |Time '''in seconds''' for the tracker to re-check for a running player in the background. Decrease this value if you want wMAL to react quicker when you have a media player running.
 |Integer
 |120
+|-
+|tracker_process
+|Regex string to match the process name of a background running player for the tracker to detect it.
+|String
+|"mplayer|mplayer2|mpv"
 |-
 |tracker_update_wait
 |Time '''in minutes''' to wait before updating an episode when a player is running. If the player is closed before this time limit is reached, the episode won't be updated.
