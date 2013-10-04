@@ -11,7 +11,7 @@ The objective is to support all the features in every site, but development is s
     | Status     | Yes | No    | No       | Yes  |  | Yes | Yes    | Yes |
     | Search/Add | Yes | No    | No       | Yes  |  | Yes | Yes    | Yes |
     | Delete     | Yes | No    | No       | Yes  |  | Yes | Yes    | Yes |
-    | View info  | No  | No    | No       | No   |  | No  | No     | No  |
+    | View info  | No  | No    | No       | Yes  |  | Yes | Yes    | Yes |
     ----------------------------------------------  ----------------------
 
 The engine currently supports launching a media player and checking for already running players.
