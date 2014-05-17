@@ -13,8 +13,8 @@ The objective is to support all the features in every site, but development is s
     | Delete     | Yes | No       | Yes  | Yes | *       |  | Yes | Yes    | Yes | P  |
     | View info  | No  | No       | Yes  | Yes | *       |  | Yes | Yes    | Yes | P  |
     ------------------------------------------------------  ---------------------------
+P = Planned    
 * = Not supported by the upstream API
-P = Planned
 
 The engine currently supports launching a media player and checking for already running players.
 
