@@ -7,8 +7,8 @@ The objective is to support all the features in every site, but development is s
     ------------------------------------------------------  ----------------------------
     | Log-in     | Yes | Yes      | Yes  | Yes | *       |  | Yes | Yes    | Yes | Yes |
     | Fetch list | Yes | Yes      | Yes  | Yes | *       |  | Yes | Yes    | Yes | Yes |
-    | Update     | Yes | No       | Yes  | Yes | *       |  | Yes | Yes    | Yes | P   |
-    | Status     | Yes | No       | Yes  | Yes | *       |  | Yes | Yes    | Yes | P   |
+    | Update     | Yes | No       | Yes  | Yes | *       |  | Yes | Yes    | Yes | Yes |
+    | Status     | Yes | No       | Yes  | Yes | *       |  | Yes | Yes    | Yes | Yes |
     | Search/Add | Yes | No       | Yes  | *   | *       |  | Yes | Yes    | Yes | P   |
     | Delete     | Yes | No       | Yes  | Yes | *       |  | Yes | Yes    | Yes | P   |
     | View info  | No  | No       | Yes  | Yes | *       |  | Yes | Yes    | Yes | P   |
