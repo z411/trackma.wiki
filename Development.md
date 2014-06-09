@@ -1,9 +1,10 @@
 This is a small development guideline.
 
 # Design goals
+- Lightweight and fast
 - Excel at managing local list offline and send/receive data over the network only when necessary
 - Highly configurable
-- Simple as possible; do what it's supposed to do and be good at it
+- Simple as possible; do what it's supposed to do and be good at it.
 - Make it easy to implement new interfaces and new libraries to connect to different list management sites
 
 # Design Model
