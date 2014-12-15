@@ -1,4 +1,4 @@
-This wiki contains information about the multi-site list manager wMAL. For more information, see [the home page](http://z411.github.com/wmal-python).
+This wiki contains information about the multi-site list manager Trackma. For more information, see [the home page](http://z411.github.com/trackma).
 
 If you have any problem, question, suggestion, or anything to say, please don't hesitate to post in the issue tracker, or send me an e-mail to z411 [at] krutt [dot] org. You can also find me on Rizon (nickname z411).
 
