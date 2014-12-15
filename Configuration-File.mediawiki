@@ -1,4 +1,4 @@
-The configuration file is a JSON file located in ~/.wmal/config.json
+The configuration file is a JSON file located in ~/.trackma/config.json
 
 {|
 ! Key
@@ -69,7 +69,7 @@ The configuration file is a JSON file located in ~/.wmal/config.json
 |true
 |-
 |tracker_interval
-|Time '''in seconds''' for the tracker to re-check for a running player in the background. Decrease this value if you want wMAL to react quicker when you have a media player running.
+|Time '''in seconds''' for the tracker to re-check for a running player in the background. Decrease this value if you want Trackma to react quicker when you have a media player running.
 |Integer
 |120
 |-
