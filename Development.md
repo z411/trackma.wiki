@@ -16,7 +16,7 @@ The program is designed in the following manner:
          v                            v
     Acccount Man.                   Local DB
 
-1. The main script (bin/wmal*) launches the ``UI``.
+1. The main script (bin/trackma*) launches the ``UI``.
 2. The ``UI`` connects to a simple ``Account Manager`` (accountman.py) which reads and saves account information.
 3. The ``UI`` launches the ``Engine`` (engine.py) providing account information.
 4. The ``Engine`` asks the ``Data Manager`` to load the list.
