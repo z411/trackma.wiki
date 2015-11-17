@@ -5,13 +5,13 @@ The objective is to support all the features in every site, but development is s
     ------------------------------------------------------  ----------------------------
     |            | MAL | Melative | VNDB | HB  | anilist |  | CLI | curses | GTK | QT  |
     ------------------------------------------------------  ----------------------------
-    | Log-in     | Yes | Yes      | Yes  | Yes | *       |  | Yes | Yes    | Yes | Yes |
-    | Fetch list | Yes | Yes      | Yes  | Yes | *       |  | Yes | Yes    | Yes | Yes |
-    | Update     | Yes | No       | Yes  | Yes | *       |  | Yes | Yes    | Yes | Yes |
-    | Status     | Yes | No       | Yes  | Yes | *       |  | Yes | Yes    | Yes | Yes |
-    | Search/Add | Yes | No       | Yes  | *   | *       |  | Yes | Yes    | Yes | Yes |
-    | Delete     | Yes | No       | Yes  | Yes | *       |  | Yes | Yes    | Yes | Yes |
-    | View info  | No  | No       | Yes  | Yes | *       |  | Yes | Yes    | Yes | Yes |
+    | Log-in     | Yes | Yes      | Yes  | Yes | Yes     |  | Yes | Yes    | Yes | Yes |
+    | Fetch list | Yes | Yes      | Yes  | Yes | Yes     |  | Yes | Yes    | Yes | Yes |
+    | Update     | Yes | No       | Yes  | Yes | Yes     |  | Yes | Yes    | Yes | Yes |
+    | Status     | Yes | No       | Yes  | Yes | Yes     |  | Yes | Yes    | Yes | Yes |
+    | Search/Add | Yes | No       | Yes  | Yes | Yes     |  | Yes | Yes    | Yes | Yes |
+    | Delete     | Yes | No       | Yes  | Yes | Yes     |  | Yes | Yes    | Yes | Yes |
+    | View info  | No  | No       | Yes  | Yes | Yes     |  | Yes | Yes    | Yes | Yes |
     ------------------------------------------------------  ----------------------------
 P = Planned    
 * = Not supported by the upstream API
