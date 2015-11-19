@@ -6,10 +6,11 @@ Trackma currently only provides modification for essential elements (progress, s
 
 ### Library change detector and Multiple tracker support
 Trackma currently supports one tracker type enabled at the same time. The idea is to rework the tracker system to support more than one tracker of different types enabled at the same time (all in one thread).
+
 Since the library needs to check for changes in the library directory, I plan to implement this functionality as a tracker type, so this feature is a must before I can start on that.
 
 ### Season Browser
-My idea is to just implement this as a filter for the Add dialog, to search for dates or season instead of a keyword. This wouldn't require a brand new interface for it. The obstacle here is that different sites support it differently or not at all.
+My idea is to just implement this as a filter for the Add dialog; that is, search for dates or season instead of a keyword. That way we wouldn't require a brand new interface for it. The obstacle here is that different sites support it differently or not at all.
 
 ### Multiple hooks
 Trackma currently supports personal hooks for different signals (see docs/hook.py). I want it to support multiple hook files simultaneously.
