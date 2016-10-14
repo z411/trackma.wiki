@@ -23,5 +23,5 @@ These features most likely won't be implemented because they either have an alte
 * Internal social network integration (use hooks instead)
 * Torrent integration (use Flexget instead) (this might change)
 * Social features and other site-dependent functionality (forums, chat, etc.)
-* GTK 3 support (use [mal-gtk](https://github.com/talisein/mal-gtk) instead)
+* GTK 3 support (use [mal-gtk](https://github.com/talisein/mal-gtk) instead) (this was done, but might get dropped in the future)
 * Skins
