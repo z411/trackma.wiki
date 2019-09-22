@@ -110,12 +110,12 @@ The configuration file is a JSON file located in ~/.trackma/config.json
 |"auto"
 |-
 |tracker_update_close
-|
+|Decides whether the tracker will wait until the media player is closed to update.
 |Boolean
 |false
 |-
 |tracker_update_prompt
-|
+|Decides if it will prompt to ask before tracker updates.
 |Boolean
 |false
 |-
